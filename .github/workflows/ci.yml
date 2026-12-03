@@ -98,4 +98,4 @@ jobs:
             echo "Netlify secrets not set; skipping"; exit 0
           fi
           npm ci && npm run build
-          npx --yes netlify-cli@17 deploy --prod --dir dist --site "$NETLIFY_SITE_ID"
+          npx --yes netlify-cli@27 deploy --prod --no-build --dir dist --site "$NETLIFY_SITE_ID"
